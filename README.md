@@ -1,7 +1,7 @@
 # Jishnu PL
 
 **Software Engineer • Full Stack Developer**
-📍 Chennai, India | 📧 [jishnuprabhulavanya@gmail.com](mailto:jishnuprabhulavanya@gmail.com) | 🔗 [LinkedIn](https://www.linkedin.com/in/jishnupl/) | 💻 [GitHub](https://github.com/jishnupl07)
+📍 Chennai, India | 🔗 [LinkedIn](https://www.linkedin.com/in/jishnupl/) |
 
 ---
 
